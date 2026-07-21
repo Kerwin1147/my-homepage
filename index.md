@@ -15,9 +15,10 @@ I am an undergraduate student at the **School of Electronic Information and Comm
 My research interests include:
 *   Artificial Intelligence
 *   Computer Vision
+*   Wireless Communication
 *   Signal Processing
 
 ## Contact
 
--   **Email**: [u202314528]@hust.edu.cn
+-   **Email**: u202314528@hust.edu.cn
 -   **GitHub**: [Kerwin1147](https://github.com/Kerwin1147)
